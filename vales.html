@@ -12,12 +12,16 @@
 </head>
 <body>
     <h1 id="title">Generador de Vales</h1>
+    
     <div id="barcodeContainer">
-    <i class="fas fa-barcode"></i>
-    <input type="text" id="barcodeInput"
+    <i class="fas fa-barcode barcode-icon"></i>
+        
+    <input type="text" 
+           id="barcodeInput"
            placeholder="Escanea el código de barras"
            autocomplete="off">
 </div>
+    
     <p id="loading" style="display: none;">Cargando...</p>
     <label for="fileInput" class="custom-file-upload"><i class="fas fa-file-upload"></i> CARGAR EXCEL</label>
     <input type="file" id="fileInput" style="display: none;" />
